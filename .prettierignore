@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.local/
+package-lock.json
+
+# Preserve the reviewed planning documents; format them when substantively edited.
+docs/product-vision.md
+docs/mvp-scope.md
+docs/roadmap.md
